@@ -1,12 +1,20 @@
 # PowerMeter
 
-Welcome to PowerMeter — a Kotlin + Jetpack Compose Desktop utility for Tektronix PWS4205 Power Monitors, rewritten from Python.
-🌟 Key Features
+**PowerMeter** is a lightweight, cross-platform Kotlin + Jetpack Compose Desktop utility for **Tektronix PWS4205 Power Monitors**, rewritten from Python to deliver native desktop UI responsiveness and smooth interactive telemetry visualization.
 
-    🔌 CLI Data Collection: Connect to Tektronix PWS4205 over VISA (USB), collect voltage/current, and save to CSV with custom duration or continuous mode.
-    📈 Live Monitoring (--live): Real-time plotting of power and current values during collection (refreshed every 800ms).
-    🔍 Interactive CSV Replay (--replay):
-        Interactive dual-charts (Power & Current) with dark theme.
-        Drag-to-select specific ranges for synchronized statistic updates (avg, min, max, std).
-        Perfetto-like keyboard shortcuts (W/A/S/D or arrow keys) for smooth zooming and panning.
-        Mouse hover tooltips for precise data inspection.
+---
+
+## 🌟 Key Features
+
+*   **🔌 CLI Data Collection**
+    *   **Direct VISA Control**: Establishes high-speed communication with the Tektronix PWS4205 over USB.
+    *   **Telemetry Logging**: Periodically captures voltage and current readings, exporting data to structured CSV format.
+    *   **Flexible Configurations**: Run with custom time limits (e.g., `-d 10s`, `-d 5min`, `-d 1h`) or run indefinitely in continuous mode.
+*   **📈 Real-time Live Monitoring (`--live`)**
+    *   **Instant Visualization**: Displays live-updating power (W) and current (A) curves during data logging.
+    *   **Optimized Performance**: Thread-safe polling buffers provide a clean 800ms UI refresh rate.
+*   **🔍 Interactive CSV Replay (`--replay`)**
+    *   **Dual-Chart Viewer**: Responsive Power and Current graphs rendered in an elegant, high-contrast dark theme.
+    *   **Drag-to-Select Analysis**: Drag horizontally on either chart to highlight an interval and instantly view synchronized range statistics (average, minimum, maximum, standard deviation).
+    *   **Perfetto-Inspired Controls**: Seamlessly pan (`A`/`D` or Arrow keys) and zoom (`W`/`S` or Arrow keys) across the timeline.
+    *   **Interactive Tooltips**: Cursor-following crosshair with nearest-point matching and a precise numerical tooltip overlay.
